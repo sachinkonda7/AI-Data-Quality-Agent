@@ -1,0 +1,9 @@
+order_id,customer_name,amount,status,order_date
+1,Alice,250,completed,01-01-2024
+2,Bob,,pending,02-01-2024
+3,,150,completed,03-01-2024
+4,Diana,INVALID,shipped,04-01-2024
+5,Eve,300,completed,05-01-2024
+6,Frank,450,,06-01-2024
+7,Grace,200,completed,not-a-date
+8,Hank,200,completed,08-01-2024

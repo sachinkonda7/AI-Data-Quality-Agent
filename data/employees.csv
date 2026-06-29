@@ -1,0 +1,21 @@
+employee_id,full_name,email,department,salary,join_date,phone,manager_id,status,age
+1,Alice Johnson,alice@company.com,Engineering,85000,2021-03-15,9876543210,101,active,29
+2,Bob Smith,bob@company.com,Marketing,62000,2020-07-22,9123456780,102,active,34
+3,,carol@company.com,HR,55000,2019-11-01,9988776655,103,active,41
+4,Diana Prince,diana@company.com,Engineering,92000,2022-01-10,,101,active,27
+5,Evan Turner,evan@company.com,Sales,INVALID,2021-05-18,9871234560,104,active,30
+6,Fiona Green,fiona@company.com,Marketing,67000,not-a-date,9765432100,102,active,28
+7,George King,,Engineering,78000,2020-09-30,9654321090,101,active,35
+8,Hannah White,hannah@company.com,HR,,2018-04-25,9543210980,103,resigned,44
+9,Ivan Black,ivan@company.com,Sales,71000,2023-02-14,9432109870,104,active,26
+10,Julia Adams,julia@company.com,Engineering,88000,2021-08-19,9321098760,101,active,31
+11,Kevin Brown,kevincompany.com,Marketing,59000,2022-06-05,9210987650,102,active,29
+12,Laura Wilson,laura@company.com,Sales,63000,2023-07-11,,104,active,33
+13,Mike Davis,mike@company.com,HR,52000,2017-12-20,9109876540,103,active,INVALID
+14,Nancy Lee,nancy@company.com,Engineering,95000,2019-06-15,9098765430,101,active,38
+15,Oscar Hill,,Sales,68000,2022-11-03,9987654320,104,active,25
+16,Paula Scott,paula@company.com,Marketing,,2020-03-28,9876543200,102,active,36
+17,Quinn Moore,quinn@company.com,Engineering,82000,2021-10-17,9765432190,101,resigned,30
+18,Rachel Adams,rachel@company.com,HR,57000,not-a-date,9654321080,103,active,42
+19,Sam Taylor,sam@company.com,Sales,74000,2023-01-09,,104,active,28
+20,Tina Brown,tina@company.com,Engineering,91000,2018-08-22,9543210970,101,active,39
